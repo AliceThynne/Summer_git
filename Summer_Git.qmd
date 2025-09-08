@@ -1,0 +1,39 @@
+---
+title: "Summer git"
+format: html
+editor: visual
+---
+
+## Setting up Git
+
+#### Downloading git
+
+Already had it downloaded, so typed in git –version
+
+-\> should come up with a version of git 3.9 or something like that
+
+#### Configure Git
+
+install usethis package, then us edit_git_config() function
+
+This tells git who I am (name and email)
+
+all fo this can be done in the terminal
+
+Nothing will happen, but it worked
+
+```{r}
+#install.packages("usethis")
+library(usethis)
+use_git_config(user.name = "AliceThynne", user.email = "alice.thynne@icloud.com")
+```
+
+#### add git repo
+
+use_git() add a repo to an existing project
+
+ensure you are working in a project
+
+```{r}
+use_git()
+```

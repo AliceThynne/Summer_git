@@ -34,6 +34,18 @@ use_git() add a repo to an existing project
 
 ensure you are working in a project
 
+If it works you should hvae a git tab next to enviornmnet / history
+
 ```{r}
 use_git()
 ```
+
+#### View commit history
+
+click clock icon (history) in git tab to bring up history
+
+#### make a commit
+
+need to commit if you want git to record changes made
+
+On git tab, hit commit (check box icon) to comit
